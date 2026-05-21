@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+pykeen
+gensim
+selenium
+webdriver-manager
+sentence-transformers
+beautifulsoup4
+ipykernel
